@@ -46,4 +46,11 @@ Hay que permitir acceso al firewall
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2011%20xampp.JPG)
 
+Y activamos la última opción para poder finalizar la instalación
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2012%20xampp.JPG)
+
+Y ya hemos terminado la instalación ahora lo que hay que hacer es iniciar los módulos Apache y MySQL 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2013%20xampp.JPG)
 
