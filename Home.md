@@ -54,3 +54,10 @@ Y ya hemos terminado la instalación ahora lo que hay que hacer es iniciar los m
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2013%20xampp.JPG)
 
+Permitir lo del firewall
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2014%20xampp.JPG)
+
+
+Y se abrira el navegador 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2015%20xampp.JPG)
