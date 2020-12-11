@@ -18,8 +18,20 @@ Nada más abrirlo nos saldrá esta ventana
 
 Aquí nos pide de seleccionar los componentes que desees pero nosotros vamos a poner todos y pulsamos en el botón de next para poder avanzar la instalación 
 
+
 ![](https://raw.github.com/IanRomero99/UF3-A4-wordpress/main/Captura%205%20xampp.JPG)
 
 
+En este apartado nos pide poner la ruta de carpeta para poder instalarlo en la carpeta que desees
 
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%206%20xampp.JPG)
 
+Nos pedirá ahora el idioma para que lo aplique a la aplicación 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%207%20xampp.JPG)
+
+En esta ventana nos pone información sobre otras aplicaciones 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%208%20xampp.JPG) 
+
+Aqui pone que ya ha empezado a instalar el xampp en nuestro ordenador 
