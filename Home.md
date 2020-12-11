@@ -16,6 +16,9 @@ Nada más abrirlo nos saldrá esta ventana
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%204%20xampp%20verdadera.JPG)
 
+
+# WORDPRESS MANUAL
+
 Aquí nos pide de seleccionar los componentes que desees pero nosotros vamos a poner todos y pulsamos en el botón de next para poder avanzar la instalación 
 
 
@@ -61,3 +64,10 @@ Permitir lo del firewall
 Y se abrira el navegador 
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2015%20xampp.JPG)
+
+
+
+# WORDPRESS DESCARGAR 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%201%20wordpress%20local.JPG)
+
