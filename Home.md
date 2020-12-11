@@ -1,1 +1,25 @@
 # XAMPP MANUAL
+
+Descargamos el xampp de la página oficial
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%201%20xampp.JPG)
+
+Se nos abrira una ventana de descarga abajo de la pantalla
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%202%20xampp.JPG)
+
+Miramos donde esta el instalador y lo abrimos 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%203%20xampp.JPG)
+
+Nada más abrirlo nos saldrá esta ventana 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%204%20xampp%20verdadera.JPG)
+
+Aquí nos pide de seleccionar los componentes que desees pero nosotros vamos a poner todos y pulsamos en el botón de next para poder avanzar la instalación 
+
+![](https://raw.github.com/IanRomero99/UF3-A4-wordpress/main/Captura%205%20xampp.JPG)
+
+
+
+
