@@ -35,3 +35,15 @@ En esta ventana nos pone información sobre otras aplicaciones
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%208%20xampp.JPG) 
 
 Aqui pone que ya ha empezado a instalar el xampp en nuestro ordenador 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%209%20xampp.JPG)
+ 
+Hay que esperarse a que se instale 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2010%20xampp.JPG)
+
+Hay que permitir acceso al firewall 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2011%20xampp.JPG)
+
+
