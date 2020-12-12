@@ -16,9 +16,6 @@ Nada más abrirlo nos saldrá esta ventana
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%204%20xampp%20verdadera.JPG)
 
-
-# WORDPRESS MANUAL
-
 Aquí nos pide de seleccionar los componentes que desees pero nosotros vamos a poner todos y pulsamos en el botón de next para poder avanzar la instalación 
 
 
@@ -61,13 +58,79 @@ Permitir lo del firewall
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2014%20xampp.JPG)
 
 
-Y se abrira el navegador 
+Y se abrirá el navegador 
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2015%20xampp.JPG)
 
 
 
-# WORDPRESS DESCARGAR 
+# WORDPRESS MANUAL
+Entramos a la página oficial de WordPress y lo descargamos en modo local y con su versión 
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%201%20wordpress%20local.JPG)
+
+Nada más darle clic a descargar estará empezando a descargarse 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%202%20wordpress%20loc)
+
+Abriremos el explorador de archivos y nos vamos al apartado de descargas y hay que descomprimir el archivo WordPress
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%203%20wordpress%20local.JPG)
+
+Entremos donde hayamos descargado la carpeta WordPress y le damos al botón de extraer todo que esta arriba a la derecha 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%204%20wordpresslocal.JPG)
+
+Creamos la base de datos en el phpMyadmin 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%205%20wordpress%20local.JPG)
+
+Le damos a crear
+ 
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%206%20wordpress%20local.JPG)
+
+Agregamos nuestro usuario 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%207%20wordpresslocal.JPG)
+
+Ponemos nuestras credenciales para crear el usuario 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%208%20wordpresslocal.JPG)
+
+Hay que poner la información que corresponda 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%209%20wordpress%20local.JPG)
+
+CLicamos a Vamos a ello para poder acabar 
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%207wordpresslocal.JPG)
+
+Ejecutamos la instalación
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2010%20wordpresslocal.JPG) 
+
+Rellenamos la información necesaria para poder seguir avanzando la instalación
+
+![](github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2011wordpresslocal.JPG) 
+
+Y ya se habrá instalado correctamente el WordPress
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2012wordpresslocal.JPG)
+
+Para entrar nos pedirá el usuario y la contraseña que pusimos
+ 
+![](github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2013wordpresslocal.JPG)
+
+Y ya estamos en WordPress local
+
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2014wordpresslocal.JPG)
+
+
+
+
+
+
+
+
+
 
