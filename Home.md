@@ -97,13 +97,14 @@ Ponemos nuestras credenciales para crear el usuario
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%208%20wordpresslocal.JPG)
 
-Hay que poner la información que corresponda 
+Empezamos con la instalacion 
+![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%207wordpresslocal.JPG)
 
+
+
+Ponemos informacion 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%209%20wordpress%20local.JPG)
 
-CLicamos a Vamos a ello para poder acabar 
-
-![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%207wordpresslocal.JPG)
 
 Ejecutamos la instalación
 
