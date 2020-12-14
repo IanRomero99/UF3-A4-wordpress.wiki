@@ -127,6 +127,7 @@ Y ya estamos en WordPress local
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2014wordpresslocal.JPG)
 
 
+# GLOSARIO
 
 
 
