@@ -129,6 +129,16 @@ Y ya estamos en WordPress local
 
 # GLOSARIO
 
+Back end: Es una parte de desarollo que utilizan las webs para que se pueda funcionar bien el sitio web 
+Front end:ES la parte de la web que interactua con los usuarios 
+Database: Son unos datos que se guardan y se utiliza despues 
+htdocs:
+PHP:
+phpMyAdmin:
+Role:
+Web server:
+Widget:
+
 
 
 
