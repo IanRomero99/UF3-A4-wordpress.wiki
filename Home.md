@@ -126,25 +126,30 @@ Y ya estamos en WordPress local
 
 ![](https://github.com/IanRomero99/UF3-A4-wordpress/blob/main/Captura%2014wordpresslocal.JPG)
 
+# PROBLEMAS QUE ME SURGIO EN EL TRABAJO
+Tuve un problema sobre el xampp que lo instale dos veces y no me dejaba ejecutarlo, y por eso no me iba y tuve que borrarlo y volverlo a instalar 
+
 
 # GLOSARIO
 
-Back end: Es una parte de desarrollo que utilizan las webs para que se pueda funcionar bien el sitio web 
-Front end:Es la parte de la web que interactúa con los usuarios 
+Back end: Es una parte de desarrollo que utilizan las webs para que se pueda funcionar bien el sitio web, primero te tendrá que salir el usuario y la contrseña   link: http://localhost/wordpress/wp-admin/
 
-Database: Son unos datos que se guardan y se utiliza después 
+Front end:El Front end es lo que ve el usuario desde wordpress link: http://localhost/wordpress/
 
-htdocs: Es una carpeta donde se guarda los archivos que utilizamos PHP, básicamente es la raíz del servidor 
+Database: Son unos datos que se guardan en acceso directo y eso es la base de datos link: http://localhost/phpmyadmin/
 
-PHP: El PHP es un lenguaje de código 
+htdocs: Es una carpeta donde se guarda los archivos que utilizamos PHP es la carpeta de xampp y dentro de alli nos encontramos al htdocs , básicamente es la raíz del servidor /xampp/htdocs 
 
-phpMyAdmin:
-Role: Un role es una serie de tareas que se le asigna al servidor web 
+PHP: El PHP es un lenguaje de código que se utiliza en páginas webs, 
+ 
+
+phpMyAdmin: Es una base de datos que utiliza PHP mediante páginas webs link: http://localhost/phpmyadmin/
+
+Role: Un role es una serie de tareas que da permisos a cada perfil de usuario 
 
 Web server: El servidor web es una aplicación que lo que realiza son conexiones bidireccionales 
 
-Widget: Este programa o aplicacion dan acceso a funciones 
-
+Widget: Es una función que tiene wordpress que es enganchar algún formato 
 
 
 
