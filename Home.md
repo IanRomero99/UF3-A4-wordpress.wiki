@@ -132,12 +132,12 @@ Y ya estamos en WordPress local
 Back end: Es una parte de desarollo que utilizan las webs para que se pueda funcionar bien el sitio web 
 Front end:ES la parte de la web que interactua con los usuarios 
 Database: Son unos datos que se guardan y se utiliza despues 
-htdocs:
-PHP:
+htdocs: Es una carpeta donde se guarda los archivos que utilizamos PHP 
+PHP: El PHP es un lenguaje de codigo 
 phpMyAdmin:
-Role:
-Web server:
-Widget:
+Role: Un role es una serie de tareas que se le asigna al servidor web 
+Web server: El servidor web es una aplicacion que lo que realiza son conexiones bidireccionales 
+Widget: Este programa o aplicacion dan acceso a funciones 
 
 
 
